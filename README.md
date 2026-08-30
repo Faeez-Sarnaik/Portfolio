@@ -2,11 +2,11 @@
 
 A modern, responsive personal portfolio website built to showcase my skills, projects, education, internship experience, and journey as a MERN Stack Developer.
 
-🌐 Live Website
+## 🌐 Live Website
 
 [Visit My Portfolio](#)
 
-👨‍💻 About
+## 👨‍💻 About
 
 Hi, I'm **Faeez Sarnaik**, an MCA graduate and MERN Stack Developer based in Thane, Maharashtra.
 
@@ -14,7 +14,7 @@ I enjoy building responsive web applications, REST APIs, and full-stack solution
 
 I'm currently open to opportunities where I can contribute, learn, and grow as a developer.
 
-✨ Features
+## ✨ Features
 
 - Modern dark-themed UI
 - Responsive design for desktop, tablet, and mobile
@@ -29,7 +29,7 @@ I'm currently open to opportunities where I can contribute, learn, and grow as a
 - Contact section
 - Mobile-friendly navigation
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
 - React.js
@@ -39,14 +39,14 @@ I'm currently open to opportunities where I can contribute, learn, and grow as a
 - CSS3
 - Tailwind CSS
 
-Backend & Database
+### Backend & Database
 - Node.js
 - Spring Boot
 - MongoDB
 - MySQL
 - REST APIs
 
-Authentication
+### Authentication
 - JWT Authentication
 - NextAuth
 
@@ -56,45 +56,45 @@ Authentication
 - VS Code
 - Framer Motion
 
-📂 Featured Projects
+## 📂 Featured Projects
 
-TurfMate
-AI-Integrated Turf Booking & Management Platform
+### TurfMate
+**AI-Integrated Turf Booking & Management Platform**
 
 A full-stack MERN application designed to streamline turf booking and management through dedicated User and Admin portals.
 
-Technologies:
+**Technologies:**
 React.js, Node.js, MongoDB, JWT Authentication, Cloudinary, Bootstrap
 
-MediKart
-Online Pharmacy & Inventory Management Platform
+### MediKart
+**Online Pharmacy & Inventory Management Platform**
 
 A full-stack pharmacy and inventory management application developed during my Software Development Internship at QUASKILLS.
 
-Technologies:
+**Technologies:**
 React.js, Spring Boot, MySQL, JWT Authentication, Bootstrap
 
-Finance Manager
-Personal Finance Management Web Application
+### Finance Manager
+**Personal Finance Management Web Application**
 
 A finance management application for tracking income, expenses, budgets, and financial goals through an interactive dashboard.
 
-Technologies:
+**Technologies:**
 Next.js, React.js, MongoDB, NextAuth, Tailwind CSS, Chart.js
 
-Chatty
-Real-Time Chat Application
+### Chatty
+**Real-Time Chat Application**
 
 A MERN-based real-time chat application supporting secure authentication and one-to-one messaging using Socket.io.
 
-Technologies:
+**Technologies:**
 React.js, Node.js, Express.js, MongoDB, Socket.io, JWT Authentication
 
-💼 Experience
+## 💼 Experience
 
-Software Development Intern — QUASKILLS
+### Software Development Intern — QUASKILLS
 
-Thane, Maharashtra
+**Thane, Maharashtra**
 
 Worked on MediKart, a full-stack pharmacy and inventory management platform.
 
@@ -107,37 +107,37 @@ Responsibilities included:
 - Application testing and debugging
 - Technical documentation
 
-🎓 Education
+## 🎓 Education
 
-Master of Computer Applications (MCA)
+### Master of Computer Applications (MCA)
 
 NCRD's Sterling Institute  
 University of Mumbai  
-2024–2026 | CGPA: 7.20/10
+**2024–2026 | CGPA: 7.20/10**
 
-Bachelor of Science in Information Technology (B.Sc. IT)
+### Bachelor of Science in Information Technology (B.Sc. IT)
 
 A.E. Kalsekar Arts, Science & Commerce Degree College  
 University of Mumbai  
-2020–2023 | CGPA: 7.57/10
+**2020–2023 | CGPA: 7.57/10**
 
-📜 Certifications
+## 📜 Certifications
 
 - NPTEL — Software Testing
 - NPTEL — Cloud Computing
 - Front-End Development Certification
 
-📫 Contact
+## 📫 Contact
 
 **Email:** faeez.sarnaik@gmail.com  
 **Location:** Thane, Maharashtra
 
-Connect with me
+### Connect with me
 
 - [GitHub](https://github.com/Faeez-Sarnaik)
 - [LinkedIn](https://www.linkedin.com/in/faeez-sarnaik/)
 
-🚀 Running Locally
+## 🚀 Running Locally
 
 Clone the repository:
 
