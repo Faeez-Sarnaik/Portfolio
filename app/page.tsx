@@ -536,7 +536,7 @@ export default function Home() {
               faeez.sarnaik@gmail.com
             </a>
 
-            <a href="https://linkedin.com/in/faeez-sarnaik" target="_blank" rel="noreferrer">
+            <a href="https://www.linkedin.com/in/faeez-sarnaik-626a4225b" target="_blank" rel="noreferrer">
               <span className="social-icon">in</span>
                LinkedIn
             </a>

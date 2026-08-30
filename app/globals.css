@@ -1,12 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap");
 
 :root {
-  --background: #080808;
-  --foreground: #f4f4f0;
-  --muted: #929292;
-  --line: #242424;
-  --card: #111111;
-  --accent: #d7ff4f;
+  --background: #05070d;
+  --foreground: #f4f7ff;
+  --muted: #8b95aa;
+  --line: #1c2638;
+  --card: #0b101b;
+  --accent: #1769aa;
+  --accent-bright: #66b5ff;
+  --accent-dark: #1769aa;
 }
 
 * {
@@ -316,13 +318,13 @@ a {
 }
 
 .glow-one {
-  background: #d7ff4f;
+  background: #1685ff;
   top: 5%;
   right: -200px;
 }
 
 .glow-two {
-  background: #4f7aff;
+  background: #2563eb;
   bottom: -250px;
   left: -150px;
 }
@@ -861,4 +863,14 @@ footer a:hover {
   footer {
     padding: 25px 20px;
   }
+}
+.code-card {
+  box-shadow:
+    0 40px 100px rgba(0, 40, 100, 0.35),
+    0 0 60px rgba(77, 163, 255, 0.06),
+    inset 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.code-card:hover {
+  border-color: rgba(77, 163, 255, 0.45);
 }
