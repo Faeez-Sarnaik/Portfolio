@@ -136,10 +136,3 @@ University of Mumbai
 
 - [GitHub](https://github.com/Faeez-Sarnaik)
 - [LinkedIn](https://www.linkedin.com/in/faeez-sarnaik/)
-
-## 🚀 Running Locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/Faeez-Sarnaik/YOUR-REPOSITORY-NAME.git
